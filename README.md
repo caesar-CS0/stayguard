@@ -23,11 +23,14 @@ Données : https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
 source .venv/bin/activate          # Windows : .venv\Scripts\activate
 pip install -r requirements.txt
 
-python train_model.py              # entraînement (1 à 2 min ; --fast pour sauter le réglage)
 python -m streamlit run app.py     # application sur http://localhost:8501
 ```
 
-Le dossier `model/` fourni permet de lancer l'application directement. Si Streamlit signale une erreur au chargement du modèle (version de scikit-learn différente), relancez `python train_model.py`.
+**Entraînement (optionnel) :** le dossier `model/` fourni permet de lancer l'application directement. Relancez l'entraînement seulement si `model/` manque, si Streamlit signale une erreur au chargement du modèle (version de scikit-learn différente), ou si vous modifiez les données ou le code :
+
+```bash
+python train_model.py              # 1 à 2 min ; --fast pour sauter le réglage
+```
 
 ## Méthode
 
