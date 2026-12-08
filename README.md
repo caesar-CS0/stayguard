@@ -29,7 +29,7 @@ python -m streamlit run app.py     # application sur http://localhost:8501
 **Entraînement (optionnel) :** le dossier `model/` fourni permet de lancer l'application directement. Relancez l'entraînement seulement si `model/` manque, si Streamlit signale une erreur au chargement du modèle (version de scikit-learn différente), ou si vous modifiez les données ou le code :
 
 ```bash
-python train_model.py              # 1 à 2 min ; --fast pour sauter le réglage
+python train_model.py              # environ 1 min
 ```
 
 ## Méthode
@@ -45,7 +45,7 @@ python train_model.py              # 1 à 2 min ; --fast pour sauter le réglage
 |---|---|---|
 | Régression logistique | 0.830 | 0.625 |
 | Arbre de décision | 0.856 | 0.653 |
-| Forêt aléatoire | 0.881 | 0.686 |
+| Forêt aléatoire | 0.881 | 0.684 |
 | **Gradient Boosting** (seuil 0.36) | **0.890** | **0.697** |
 
 Jeu de test : AUC-ROC 0.893, F1 0.696. Les chiffres peuvent varier légèrement selon la version des bibliothèques.
